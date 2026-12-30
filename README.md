@@ -1,6 +1,7 @@
 **Homepage**
-<img width="946" height="409" alt="image" src="https://github.com/user-attachments/assets/5792ba41-c0b6-4e5a-a994-72bcd7e12107" />
-<img width="948" height="361" alt="image" src="https://github.com/user-attachments/assets/de90479e-697f-451b-93d8-be7c2dbb96c8" />
+<img width="944" height="409" alt="image" src="https://github.com/user-attachments/assets/a6e0d96a-252e-447c-a8c6-7c9e40e08d85" />
+<img width="949" height="398" alt="image" src="https://github.com/user-attachments/assets/68ee1813-5d41-459b-b4a4-9c52bf5ceae9" />
+
 
 **Admin Section**
 <img width="944" height="408" alt="image" src="https://github.com/user-attachments/assets/2714773c-cabd-4cbf-b23f-b94382b3bdb8" />
