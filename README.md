@@ -12,6 +12,8 @@
 
 **Patient Section**
 <img width="947" height="410" alt="image" src="https://github.com/user-attachments/assets/969d8458-b723-42ce-8ca2-8311270cffe3" />**
-**Appointment Booking**
+**Patient account creation**
 <img width="956" height="410" alt="image" src="https://github.com/user-attachments/assets/f9e1be1f-e6e3-4132-b472-e5e6b50fba62" />
+**Appointment Booking**
+<img width="944" height="407" alt="image" src="https://github.com/user-attachments/assets/b6f84813-0c16-49e1-845b-049f4b9c4d63" />
 
